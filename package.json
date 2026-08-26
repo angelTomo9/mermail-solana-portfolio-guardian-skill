@@ -1,0 +1,12 @@
+{
+  "name": "mermail-solana-portfolio-guardian-skill",
+  "version": "1.0.0",
+  "description": "Production Mermail Agent Skill for Autonomous Solana On-Chain Alerts, RPC Ingestion & Portfolio Guardian.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "author": "angelTomo9",
+  "license": "MIT"
+}

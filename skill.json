@@ -1,0 +1,24 @@
+{
+  "name": "SolanaPortfolioGuardian",
+  "version": "1.0.0",
+  "description": "Monitors Solana wallet balances, staking rewards, and abnormal gas spendings, dispatching alerts to Mermail decentralized inbox.",
+  "author": "angelTomo9",
+  "inputs": {
+    "walletAddress": {
+      "type": "string",
+      "description": "Solana public key to monitor"
+    },
+    "thresholdSol": {
+      "type": "number",
+      "description": "Minimum SOL balance trigger"
+    }
+  },
+  "outputs": {
+    "status": {
+      "type": "string"
+    },
+    "alerts": {
+      "type": "array"
+    }
+  }
+}
